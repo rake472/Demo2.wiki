@@ -24,6 +24,13 @@ L298 Motor Driver module.
 |Battery connecter|195|
 |Arduino car kit|350|
 
+
+
+
+
+
+
+https://drive.google.com/file/d/1Nh3s3W1g9sEb7kkmI6Vafg976UdyfEou/view?usp=drivesdk
 ### Working:
 Bluetooth controlled car is controlled by using laptop insted of any other method like android mobile phone etc. Here only need to touch in laptop to controlled car in forward, backward, left and right in the direction so here only using the Laptops, or button gesture. 
 
